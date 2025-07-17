@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
@@ -19,7 +18,7 @@ const Navbar = () => {
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
             <Link to="/" className="text-white hover:text-ginny-teal transition-colors">Home</Link>
-            <Link to="/cjb-dashboard" className="text-white hover:text-ginny-teal transition-colors">Dashboard</Link>
+            <Link to="/internal-dashboard" className="text-white hover:text-ginny-teal transition-colors">Dashboard</Link>
             {/* <Link to="/analytics" className="text-white hover:text-ginny-teal transition-colors">Analytics</Link>
             <Link to="/routes" className="text-white hover:text-ginny-teal transition-colors">Bus Routes</Link> */}
             <Button className="bg-gradient-to-r from-ginny-teal to-ginny-green text-black font-semibold hover:opacity-90 transition-opacity">
@@ -51,7 +50,7 @@ const Navbar = () => {
               Home
             </Link>
             <Link 
-              to="/dashboard" 
+              to="/internal-dashboard" 
               className="block text-white hover:text-ginny-teal transition-colors"
               onClick={() => setIsMenuOpen(false)}
             >

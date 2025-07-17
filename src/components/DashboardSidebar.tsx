@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { LayoutDashboard, BarChart, Map, Settings, LogOut, Activity ,Cpu} from 'lucide-react';
@@ -40,41 +39,47 @@ const DashboardSidebar = () => {
       </div>
       
       <div className="flex-1 px-3 py-4 space-y-2">
-        {/* <NavItem 
+        <NavItem 
           icon={<LayoutDashboard size={20} />} 
           label="Dashboard" 
           to="/dashboard" 
           isActive={currentPath === '/dashboard'} 
-        /> */}
-        {/* <NavItem 
+        />
+        <NavItem 
           icon={<BarChart size={20} />} 
           label="Analytics" 
           to="/analytics" 
           isActive={currentPath === '/analytics'} 
-        /> */}
-        {/* <NavItem 
+        />
+        <NavItem 
           icon={<Map size={20} />} 
           label="Bus Routes" 
           to="/routes" 
           isActive={currentPath === '/routes'} 
-        /> */}
-        {/* <NavItem 
+        />
+        <NavItem 
           icon={<Activity size={20} />} 
           label="Condition Monitoring" 
           to="/condition-monitoring" 
           isActive={currentPath === '/condition-monitoring'} 
-        /> */}
-        {/* <NavItem 
+        />
+        <NavItem 
           icon={<Cpu size={20} />} 
           label="CJB Monitoring" 
           to="/cjb-monitoring" 
           isActive={currentPath === '/cjb-monitoring'} 
-        /> */}
+        />
         <NavItem 
           icon={<Cpu size={20} />} 
           label="CJB Dashboard" 
           to="/cjb-dashboard" 
           isActive={currentPath === '/cjb-dashboard'} 
+        />
+        <NavItem 
+          icon={<LayoutDashboard size={20} />} 
+          label="Internal Dashboard" 
+          to="/internal-dashboard" 
+          isActive={currentPath === '/internal-dashboard'} 
         />
          {/* <NavItem 
           icon={<Activity size={20} />} 

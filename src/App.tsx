@@ -1,4 +1,3 @@
-
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -11,6 +10,7 @@ import BusRoutes from "./pages/BusRoutes";
 import ConditionMonitoring from "./pages/ConditionMonitoring";
 import CJBMonitoring from "./pages/CJBMonitoring";
 import CJBMonitoringDashboard from "./pages/CJBMonitoringDashboard";
+import InternalDashboard from "./pages/InternalDashboard"; // Import the new dashboard
 import NotFound from "./pages/NotFound";
 import VelocityDashboard from "./pages/VelocityDashboard";
 
@@ -31,6 +31,7 @@ const App = () => (
           <Route path="/condition-monitoring" element={<ConditionMonitoring />} />
           <Route path="/cjb-monitoring" element={<CJBMonitoring />} />
           <Route path="/cjb-dashboard" element={<CJBMonitoringDashboard />} />
+          <Route path="/internal-dashboard" element={<InternalDashboard />} /> {/* New route */}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
