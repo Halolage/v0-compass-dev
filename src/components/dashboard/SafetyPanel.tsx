@@ -17,7 +17,7 @@ const passengerFallData = [
 
 const SafetyPanel = () => {
   return (
-    <div className="glass-card p-4 h-full flex flex-col">
+    <div className="glass-card p-4">
       <div className="flex justify-between items-center mb-4">
         <h2 className="text-lg font-semibold text-ginny-orange flex items-center">
           <span className="w-3 h-3 bg-ginny-orange rounded-full mr-2"></span>
@@ -27,7 +27,7 @@ const SafetyPanel = () => {
       </div>
 
       <h3 className="text-white text-sm mb-3">Bus Accidents by Operators</h3>
-      <div className="overflow-x-auto overflow-y-auto flex-1 mb-6">
+      <div className="overflow-x-auto mb-6">
         <table className="w-full text-left text-sm">
           <thead>
             <tr className="border-b border-ginny-teal/30">
@@ -49,7 +49,7 @@ const SafetyPanel = () => {
       </div>
 
       <h3 className="text-white text-sm mb-3">Passenger Fall Analysis</h3>
-      <div className="overflow-x-auto overflow-y-auto flex-1">
+      <div className="overflow-x-auto">
         <table className="w-full text-left text-sm">
           <thead>
             <tr className="border-b border-ginny-teal/30">

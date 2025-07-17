@@ -1,13 +1,13 @@
 "use client";
 
-import React from 'react';
+import React, { useState } from 'react';
 import DashboardSidebar from '@/components/DashboardSidebar';
 import DashboardHeader from '@/components/dashboard/DashboardHeader';
 import HealthStatusCard from '@/components/dashboard/HealthStatusCard';
 import HeadwayDeviationPanel from '@/components/dashboard/HeadwayDeviationPanel';
 import ETAPanel from '@/components/dashboard/ETAPanel';
 import SafetyPanel from '@/components/dashboard/SafetyPanel';
-import { BatteryCharging, Cpu, Thermometer, Zap, CircleCheck } from 'lucide-react';
+import { BatteryCharging, Cpu, Thermometer, Zap, BusFront, AlertTriangle, CircleCheck } from 'lucide-react';
 
 const InternalDashboard = () => {
   // Mock data for health status cards
@@ -40,16 +40,14 @@ const InternalDashboard = () => {
   return (
     <div className="min-h-screen bg-ginny-dark text-white flex">
       <DashboardSidebar />
-      
       <div className="flex-1 flex flex-col overflow-hidden">
         <DashboardHeader />
-        
-        <main className="flex-1 p-6">
-          <div className="grid grid-cols-12 gap-6 h-full">
+        <main className="flex-1 p-6 overflow-auto">
+          <div className="grid grid-cols-12 gap-6">
             {/* Left Column */}
-            <div className="col-span-12 lg:col-span-3 flex flex-col gap-6">
+            <div className="col-span-12 lg:col-span-3 space-y-6">
               {/* E-BUS 1 */}
-              <div className="glass-card p-4 flex-1">
+              <div className="glass-card p-4">
                 <h2 className="text-lg font-semibold text-ginny-teal mb-4 flex items-center">
                   <span className="w-3 h-3 bg-ginny-teal rounded-full mr-2"></span>
                   E-BUS
@@ -71,7 +69,7 @@ const InternalDashboard = () => {
               </div>
 
               {/* CJB HEALTH 1 */}
-              <div className="glass-card p-4 flex-1">
+              <div className="glass-card p-4">
                 <h2 className="text-lg font-semibold text-ginny-teal mb-4 flex items-center">
                   <span className="w-3 h-3 bg-ginny-teal rounded-full mr-2"></span>
                   CJB HEALTH
@@ -99,7 +97,7 @@ const InternalDashboard = () => {
               </div>
 
               {/* E-BUS 2 */}
-              <div className="glass-card p-4 flex-1">
+              <div className="glass-card p-4">
                 <h2 className="text-lg font-semibold text-ginny-purple mb-4 flex items-center">
                   <span className="w-3 h-3 bg-ginny-purple rounded-full mr-2"></span>
                   E-BUS
@@ -121,7 +119,7 @@ const InternalDashboard = () => {
               </div>
 
               {/* CJB HEALTH 2 */}
-              <div className="glass-card p-4 flex-1">
+              <div className="glass-card p-4">
                 <h2 className="text-lg font-semibold text-ginny-purple mb-4 flex items-center">
                   <span className="w-3 h-3 bg-ginny-purple rounded-full mr-2"></span>
                   CJB HEALTH
@@ -150,12 +148,12 @@ const InternalDashboard = () => {
             </div>
 
             {/* Center Column (Map) */}
-            <div className="col-span-12 lg:col-span-6 flex flex-col">
+            <div className="col-span-12 lg:col-span-6">
               <HeadwayDeviationPanel />
             </div>
 
             {/* Right Column */}
-            <div className="col-span-12 lg:col-span-3 flex flex-col gap-6">
+            <div className="col-span-12 lg:col-span-3 space-y-6">
               <ETAPanel />
               <SafetyPanel />
             </div>

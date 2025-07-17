@@ -17,7 +17,7 @@ const etaData = [
 
 const ETAPanel = () => {
   return (
-    <div className="glass-card p-4 h-full flex flex-col">
+    <div className="glass-card p-4">
       <div className="flex justify-between items-center mb-4">
         <h2 className="text-lg font-semibold text-ginny-orange flex items-center">
           <span className="w-3 h-3 bg-ginny-orange rounded-full mr-2"></span>
@@ -26,7 +26,7 @@ const ETAPanel = () => {
         <span className="text-gray-400 text-xs">Last Update: 29 June 2025, 8:45AM</span>
       </div>
       <h3 className="text-white text-sm mb-3">Top 10 Buses With Inaccurate ETA</h3>
-      <div className="overflow-x-auto overflow-y-auto flex-1">
+      <div className="overflow-x-auto">
         <table className="w-full text-left text-sm">
           <thead>
             <tr className="border-b border-ginny-teal/30">
