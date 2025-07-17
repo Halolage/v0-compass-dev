@@ -17,30 +17,30 @@ const etaData = [
 
 const ETAPanel = () => {
   return (
-    <div className="glass-card p-4">
-      <div className="flex justify-between items-center mb-4">
+    <div className="glass-card p-3"> {/* Reduced p-4 to p-3 */}
+      <div className="flex justify-between items-center mb-3"> {/* Reduced mb-4 to mb-3 */}
         <h2 className="text-lg font-semibold text-ginny-orange flex items-center">
           <span className="w-3 h-3 bg-ginny-orange rounded-full mr-2"></span>
           ETA
         </h2>
         <span className="text-gray-400 text-xs">Last Update: 29 June 2025, 8:45AM</span>
       </div>
-      <h3 className="text-white text-sm mb-3">Top 10 Buses With Inaccurate ETA</h3>
+      <h3 className="text-white text-sm mb-2">Top 10 Buses With Inaccurate ETA</h3> {/* Reduced mb-3 to mb-2 */}
       <div className="overflow-x-auto">
         <table className="w-full text-left text-sm">
           <thead>
             <tr className="border-b border-ginny-teal/30">
-              <th className="py-1 text-gray-400">Operator</th> {/* Changed py-2 to py-1 */}
-              <th className="py-1 text-gray-400">Service</th> {/* Changed py-2 to py-1 */}
-              <th className="py-1 text-gray-400">Plate</th> {/* Changed py-2 to py-1 */}
+              <th className="py-1 text-gray-400">Operator</th>
+              <th className="py-1 text-gray-400">Service</th>
+              <th className="py-1 text-gray-400">Plate</th>
             </tr>
           </thead>
           <tbody>
             {etaData.map((row, index) => (
               <tr key={index} className="border-b border-ginny-teal/10 last:border-b-0">
-                <td className="py-1 text-white">{row.operator}</td> {/* Changed py-2 to py-1 */}
-                <td className="py-1 text-white">{row.service}</td> {/* Changed py-2 to py-1 */}
-                <td className="py-1 text-white">{row.plate}</td> {/* Changed py-2 to py-1 */}
+                <td className="py-1 text-white">{row.operator}</td>
+                <td className="py-1 text-white">{row.service}</td>
+                <td className="py-1 text-white">{row.plate}</td>
               </tr>
             ))}
           </tbody>

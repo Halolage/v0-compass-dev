@@ -14,10 +14,10 @@ const HealthStatusCard: React.FC<HealthStatusCardProps> = ({ title, value, statu
   const statusBgClass = status === 'Fault' ? 'bg-ginny-red/20' : 'bg-ginny-orange/20';
 
   return (
-    <div className="glass-card p-3 text-center border border-ginny-teal/30">
-      <p className="text-gray-400 text-xs uppercase tracking-wider mb-1">{title}</p>
-      <div className="flex items-center justify-center space-x-2 mb-2">
-        <span className="text-2xl font-bold text-white">{value}</span> {/* Changed from text-3xl to text-2xl */}
+    <div className="glass-card p-2 text-center border border-ginny-teal/30"> {/* Reduced p-3 to p-2 */}
+      <p className="text-gray-400 text-xs uppercase tracking-wider mb-0">{title}</p> {/* Reduced mb-1 to mb-0 */}
+      <div className="flex items-center justify-center space-x-2 mb-1"> {/* Reduced mb-2 to mb-1 */}
+        <span className="text-xl font-bold text-white">{value}</span> {/* Changed from text-2xl to text-xl */}
         <div className="w-6 h-6 rounded-full flex items-center justify-center">
           {icon}
         </div>

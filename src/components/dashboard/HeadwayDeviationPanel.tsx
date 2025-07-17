@@ -17,13 +17,13 @@ const HeadwayDeviationPanel = () => {
   const [grc, setGrc] = useState('all');
 
   return (
-    <div className="glass-card p-6 h-full flex flex-col">
-      <h2 className="text-xl font-semibold text-ginny-orange mb-4 flex items-center">
+    <div className="glass-card p-4 h-full flex flex-col"> {/* Reduced p-6 to p-4 */}
+      <h2 className="text-xl font-semibold text-ginny-orange mb-3 flex items-center"> {/* Reduced mb-4 to mb-3 */}
         <span className="w-3 h-3 bg-ginny-orange rounded-full mr-2"></span>
         HEADWAY DEVIATION
       </h2>
 
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-3 mb-4"> {/* Reduced gap-4 to gap-3, mb-6 to mb-4 */}
         <div>
           <label className="block text-gray-400 text-sm mb-2">Week Start from:</label>
           <Popover>
@@ -52,7 +52,7 @@ const HeadwayDeviationPanel = () => {
 
         <div>
           <label className="block text-gray-400 text-sm mb-2">Day Type</label>
-          <div className="flex flex-col space-y-2">
+          <div className="flex flex-col space-y-1"> {/* Reduced space-y-2 to space-y-1 */}
             <label className="flex items-center text-white">
               <input
                 type="radio"
@@ -80,7 +80,7 @@ const HeadwayDeviationPanel = () => {
 
         <div>
           <label className="block text-gray-400 text-sm mb-2">Time of Day</label>
-          <div className="flex flex-col space-y-2">
+          <div className="flex flex-col space-y-1"> {/* Reduced space-y-2 to space-y-1 */}
             <label className="flex items-center text-white">
               <input
                 type="radio"
@@ -123,7 +123,7 @@ const HeadwayDeviationPanel = () => {
         </div>
       </div>
 
-      <div className="flex-1 relative min-h-[300px] lg:min-h-[450px]"> {/* Reduced min-height */}
+      <div className="flex-1 relative min-h-[300px] lg:min-h-[380px]"> {/* Reduced lg:min-h from 450px to 380px */}
         <img
           src="/lovable-uploads/singapore-map.png"
           alt="Headway Deviation Map"

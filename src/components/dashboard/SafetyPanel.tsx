@@ -17,8 +17,8 @@ const passengerFallData = [
 
 const SafetyPanel = () => {
   return (
-    <div className="glass-card p-4">
-      <div className="flex justify-between items-center mb-4">
+    <div className="glass-card p-3"> {/* Reduced p-4 to p-3 */}
+      <div className="flex justify-between items-center mb-3"> {/* Reduced mb-4 to mb-3 */}
         <h2 className="text-lg font-semibold text-ginny-orange flex items-center">
           <span className="w-3 h-3 bg-ginny-orange rounded-full mr-2"></span>
           SAFETY
@@ -26,44 +26,44 @@ const SafetyPanel = () => {
         <span className="text-gray-400 text-xs">Last Update: 1 June 2025, 10:23AM</span>
       </div>
 
-      <h3 className="text-white text-sm mb-3">Bus Accidents by Operators</h3>
-      <div className="overflow-x-auto mb-6">
+      <h3 className="text-white text-sm mb-2">Bus Accidents by Operators</h3> {/* Reduced mb-3 to mb-2 */}
+      <div className="overflow-x-auto mb-4"> {/* Reduced mb-6 to mb-4 */}
         <table className="w-full text-left text-sm">
           <thead>
             <tr className="border-b border-ginny-teal/30">
-              <th className="py-1 text-gray-400">Operator</th> {/* Changed py-2 to py-1 */}
-              <th className="py-1 text-gray-400">At Fault</th> {/* Changed py-2 to py-1 */}
-              <th className="py-1 text-gray-400">Not At Fault</th> {/* Changed py-2 to py-1 */}
+              <th className="py-1 text-gray-400">Operator</th>
+              <th className="py-1 text-gray-400">At Fault</th>
+              <th className="py-1 text-gray-400">Not At Fault</th>
             </tr>
           </thead>
           <tbody>
             {accidentData.map((row, index) => (
               <tr key={index} className="border-b border-ginny-teal/10 last:border-b-0">
-                <td className="py-1 text-white">{row.operator}</td> {/* Changed py-2 to py-1 */}
-                <td className="py-1 text-white">{row.atFault.toLocaleString()}</td> {/* Changed py-2 to py-1 */}
-                <td className="py-1 text-white">{row.notAtFault.toLocaleString()}</td> {/* Changed py-2 to py-1 */}
+                <td className="py-1 text-white">{row.operator}</td>
+                <td className="py-1 text-white">{row.atFault.toLocaleString()}</td>
+                <td className="py-1 text-white">{row.notAtFault.toLocaleString()}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
 
-      <h3 className="text-white text-sm mb-3">Passenger Fall Analysis</h3>
+      <h3 className="text-white text-sm mb-2">Passenger Fall Analysis</h3> {/* Reduced mb-3 to mb-2 */}
       <div className="overflow-x-auto">
         <table className="w-full text-left text-sm">
           <thead>
             <tr className="border-b border-ginny-teal/30">
-              <th className="py-1 text-gray-400">Month</th> {/* Changed py-2 to py-1 */}
-              <th className="py-1 text-gray-400">Elderly</th> {/* Changed py-2 to py-1 */}
-              <th className="py-1 text-gray-400">Total</th> {/* Changed py-2 to py-1 */}
+              <th className="py-1 text-gray-400">Month</th>
+              <th className="py-1 text-gray-400">Elderly</th>
+              <th className="py-1 text-gray-400">Total</th>
             </tr>
           </thead>
           <tbody>
             {passengerFallData.map((row, index) => (
               <tr key={index} className="border-b border-ginny-teal/10 last:border-b-0">
-                <td className="py-1 text-white">{row.month}</td> {/* Changed py-2 to py-1 */}
-                <td className="py-1 text-white">{row.elderly.toLocaleString()}</td> {/* Changed py-2 to py-1 */}
-                <td className="py-1 text-white">{row.total.toLocaleString()}</td> {/* Changed py-2 to py-1 */}
+                <td className="py-1 text-white">{row.month}</td>
+                <td className="py-1 text-white">{row.elderly.toLocaleString()}</td>
+                <td className="py-1 text-white">{row.total.toLocaleString()}</td>
               </tr>
             ))}
           </tbody>
