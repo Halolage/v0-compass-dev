@@ -1,7 +1,8 @@
+"use client";
 
 import React from 'react';
 import Plot from 'react-plotly.js';
-import type { Layout, Config, Data } from 'plotly.js-dist-min';
+import type { Layout, Config, Data } from 'plotly.js'; // Changed from 'plotly.js-dist-min'
 
 interface PlotlyChartProps {
   type: 'line' | 'bar' | 'scatter' | 'pie' | 'heatmap';
@@ -83,4 +84,3 @@ const PlotlyChart: React.FC<PlotlyChartProps> = ({
 };
 
 export default PlotlyChart;
-
