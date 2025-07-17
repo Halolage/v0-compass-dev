@@ -17,15 +17,15 @@ const etaData = [
 
 const ETAPanel = () => {
   return (
-    <div className="glass-card p-3"> {/* Kept p-3 */}
-      <div className="flex justify-between items-center mb-2"> {/* Reduced mb-3 to mb-2 */}
+    <div className="glass-card p-3"> {/* Reduced p-4 to p-3 */}
+      <div className="flex justify-between items-center mb-3"> {/* Reduced mb-4 to mb-3 */}
         <h2 className="text-lg font-semibold text-ginny-orange flex items-center">
           <span className="w-3 h-3 bg-ginny-orange rounded-full mr-2"></span>
           ETA
         </h2>
         <span className="text-gray-400 text-xs">Last Update: 29 June 2025, 8:45AM</span>
       </div>
-      <h3 className="text-white text-sm mb-1">Top 10 Buses With Inaccurate ETA</h3> {/* Reduced mb-2 to mb-1 */}
+      <h3 className="text-white text-sm mb-2">Top 10 Buses With Inaccurate ETA</h3> {/* Reduced mb-3 to mb-2 */}
       <div className="overflow-x-auto">
         <table className="w-full text-left text-sm">
           <thead>

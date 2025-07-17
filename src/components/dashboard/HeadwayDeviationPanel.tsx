@@ -8,7 +8,7 @@ import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover
 import { format } from 'date-fns';
 import { Calendar } from '@/components/ui/calendar';
 import { cn } from '@/lib/utils';
-import { Button } from '@/components/ui/button';
+import { Button } from '@/components/ui/button'; // Added this import
 
 const HeadwayDeviationPanel = () => {
   const [date, setDate] = useState<Date | undefined>(new Date("2025-06-23T00:00:00"));
@@ -17,21 +17,21 @@ const HeadwayDeviationPanel = () => {
   const [grc, setGrc] = useState('all');
 
   return (
-    <div className="glass-card p-3 h-full flex flex-col"> {/* Reduced p-4 to p-3 */}
-      <h2 className="text-xl font-semibold text-ginny-orange mb-2 flex items-center"> {/* Reduced mb-3 to mb-2 */}
+    <div className="glass-card p-4 h-full flex flex-col"> {/* Reduced p-6 to p-4 */}
+      <h2 className="text-xl font-semibold text-ginny-orange mb-3 flex items-center"> {/* Reduced mb-4 to mb-3 */}
         <span className="w-3 h-3 bg-ginny-orange rounded-full mr-2"></span>
         HEADWAY DEVIATION
       </h2>
 
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-3 mb-3"> {/* Reduced mb-4 to mb-3 */}
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-3 mb-4"> {/* Reduced gap-4 to gap-3, mb-6 to mb-4 */}
         <div>
-          <label className="block text-gray-400 text-sm mb-1">Week Start from:</label> {/* Reduced mb-2 to mb-1 */}
+          <label className="block text-gray-400 text-sm mb-2">Week Start from:</label>
           <Popover>
             <PopoverTrigger asChild>
               <Button
                 variant={"outline"}
                 className={cn(
-                  "w-full justify-start text-left font-normal bg-ginny-blue/30 border-ginny-teal/30 text-white hover:bg-ginny-blue/50 h-9", // Reduced height from h-10 to h-9
+                  "w-full justify-start text-left font-normal bg-ginny-blue/30 border-ginny-teal/30 text-white hover:bg-ginny-blue/50",
                   !date && "text-muted-foreground"
                 )}
               >
@@ -51,8 +51,8 @@ const HeadwayDeviationPanel = () => {
         </div>
 
         <div>
-          <label className="block text-gray-400 text-sm mb-1">Day Type</label> {/* Reduced mb-2 to mb-1 */}
-          <div className="flex flex-col space-y-0.5"> {/* Reduced space-y-1 to space-y-0.5 */}
+          <label className="block text-gray-400 text-sm mb-2">Day Type</label>
+          <div className="flex flex-col space-y-1"> {/* Reduced space-y-2 to space-y-1 */}
             <label className="flex items-center text-white">
               <input
                 type="radio"
@@ -79,8 +79,8 @@ const HeadwayDeviationPanel = () => {
         </div>
 
         <div>
-          <label className="block text-gray-400 text-sm mb-1">Time of Day</label> {/* Reduced mb-2 to mb-1 */}
-          <div className="flex flex-col space-y-0.5"> {/* Reduced space-y-1 to space-y-0.5 */}
+          <label className="block text-gray-400 text-sm mb-2">Time of Day</label>
+          <div className="flex flex-col space-y-1"> {/* Reduced space-y-2 to space-y-1 */}
             <label className="flex items-center text-white">
               <input
                 type="radio"
@@ -107,9 +107,9 @@ const HeadwayDeviationPanel = () => {
         </div>
 
         <div>
-          <label className="block text-gray-400 text-sm mb-1">GRC</label> {/* Reduced mb-2 to mb-1 */}
+          <label className="block text-gray-400 text-sm mb-2">GRC</label>
           <Select value={grc} onValueChange={setGrc}>
-            <SelectTrigger className="w-full bg-ginny-blue/30 border-ginny-teal/30 text-white h-9"> {/* Reduced height from h-10 to h-9 */}
+            <SelectTrigger className="w-full bg-ginny-blue/30 border-ginny-teal/30 text-white">
               <SelectValue placeholder="(All)" />
             </SelectTrigger>
             <SelectContent className="bg-ginny-dark border-ginny-teal/30 text-white">
@@ -123,14 +123,14 @@ const HeadwayDeviationPanel = () => {
         </div>
       </div>
 
-      <div className="flex-1 relative min-h-[250px] lg:min-h-[300px]"> {/* Reduced min-h from 300px to 250px and lg:min-h from 380px to 300px */}
+      <div className="flex-1 relative min-h-[300px] lg:min-h-[380px]"> {/* Reduced lg:min-h from 450px to 380px */}
         <img
           src="/lovable-uploads/singapore-map.png"
           alt="Headway Deviation Map"
           className="absolute inset-0 w-full h-full object-contain"
         />
       </div>
-      <div className="text-right text-gray-400 text-xs mt-3"> {/* Reduced mt-4 to mt-3 */}
+      <div className="text-right text-gray-400 text-xs mt-4">
         Last Update: 28 June 2025, 6:20AM
       </div>
     </div>
