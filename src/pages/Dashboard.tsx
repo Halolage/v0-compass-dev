@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import DashboardSidebar from '@/components/DashboardSidebar';
 import DataCard from '@/components/DataCard';
@@ -27,24 +26,24 @@ const Dashboard = () => {
     {
       x: passengerData.weekdayPassengers.map(d => d.x),
       y: passengerData.weekdayPassengers.map(d => d.y),
-      type: 'scatter',
-      mode: 'lines',
+      type: 'scatter' as const, // Explicitly set type to 'scatter'
+      mode: 'lines' as const,
       name: 'Weekday',
       line: {
         width: 3,
-        shape: 'spline',
+        shape: 'spline' as const,
         color: '#00c6ff'
       }
     },
     {
       x: passengerData.weekendPassengers.map(d => d.x),
       y: passengerData.weekendPassengers.map(d => d.y),
-      type: 'scatter',
-      mode: 'lines',
+      type: 'scatter' as const, // Explicitly set type to 'scatter'
+      mode: 'lines' as const,
       name: 'Weekend',
       line: {
         width: 3,
-        shape: 'spline',
+        shape: 'spline' as const,
         color: '#00ff7f'
       }
     }
@@ -60,7 +59,7 @@ const Dashboard = () => {
       title: 'Number of Passengers'
     },
     legend: {
-      orientation: 'h',
+      orientation: 'h' as const, // Explicitly set orientation to 'h'
       y: -0.2
     }
   };

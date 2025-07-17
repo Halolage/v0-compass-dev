@@ -1,4 +1,3 @@
-
 import React from 'react';
 import DashboardSidebar from '@/components/DashboardSidebar';
 import PlotlyChart from '@/components/PlotlyChart';
@@ -15,7 +14,7 @@ const Analytics = () => {
       x: routePerformance.map(d => d.route),
       y: routePerformance.map(d => d.onTime),
       name: 'On Time',
-      type: 'bar',
+      type: 'bar' as const, // Explicitly set type to 'bar'
       marker: {
         color: '#00ff7f'
       }
@@ -24,7 +23,7 @@ const Analytics = () => {
       x: routePerformance.map(d => d.route),
       y: routePerformance.map(d => d.delayed),
       name: 'Delayed',
-      type: 'bar',
+      type: 'bar' as const, // Explicitly set type to 'bar'
       marker: {
         color: '#ff9d5c'
       }
@@ -33,7 +32,7 @@ const Analytics = () => {
       x: routePerformance.map(d => d.route),
       y: routePerformance.map(d => d.canceled),
       name: 'Canceled',
-      type: 'bar',
+      type: 'bar' as const, // Explicitly set type to 'bar'
       marker: {
         color: '#ff4040'
       }
@@ -44,7 +43,7 @@ const Analytics = () => {
     {
       x: fuelData.consumption.map(d => d.month),
       y: fuelData.consumption.map(d => d.consumption),
-      type: 'bar',
+      type: 'bar' as const, // Explicitly set type to 'bar'
       name: 'Fuel Consumption (L)',
       marker: {
         color: '#00c6ff'
@@ -56,8 +55,8 @@ const Analytics = () => {
     {
       x: fuelData.efficiency.map(d => d.month),
       y: fuelData.efficiency.map(d => d.efficiency),
-      type: 'scatter',
-      mode: 'lines+markers',
+      type: 'scatter' as const, // Explicitly set type to 'scatter'
+      mode: 'lines+markers' as const,
       name: 'Efficiency (km/L)',
       line: {
         width: 3,
@@ -82,7 +81,7 @@ const Analytics = () => {
       ],
       x: ['6-9 AM', '9-12 PM', '12-3 PM', '3-6 PM', '6-9 PM', '9-12 AM', '12-6 AM'],
       y: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
-      type: 'heatmap',
+      type: 'heatmap' as const, // Explicitly set type to 'heatmap'
       colorscale: [
         [0, 'rgba(0, 40, 70, 0.8)'],
         [0.25, 'rgba(0, 80, 140, 0.8)'],

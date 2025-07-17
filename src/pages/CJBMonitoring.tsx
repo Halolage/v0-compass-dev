@@ -66,8 +66,8 @@ const CJBMonitoring = () => {
     return [{
       x: data.map(d => d.timestamp),
       y: data.map(d => d[field]),
-      type: 'scatter',
-      mode: 'lines',
+      type: 'scatter' as const, // Explicitly set type to 'scatter'
+      mode: 'lines' as const,
       name: name,
       line: { color: color, width: 2 }
     }];
@@ -84,16 +84,16 @@ const CJBMonitoring = () => {
       power: [{
         x: powerData.map(d => d.timestamp),
         y: powerData.map(d => d.totalPower),
-        type: 'scatter',
-        mode: 'lines',
+        type: 'scatter' as const, // Explicitly set type to 'scatter'
+        mode: 'lines' as const,
         name: 'Total Power (W)',
         line: { color: '#ff9d5c', width: 2 }
       }],
       efficiency: [{
         x: powerData.map(d => d.timestamp),
         y: powerData.map(d => d.efficiency),
-        type: 'scatter',
-        mode: 'lines',
+        type: 'scatter' as const, // Explicitly set type to 'scatter'
+        mode: 'lines' as const,
         name: 'Power Efficiency',
         line: { color: '#7e69AB', width: 2 }
       }]
