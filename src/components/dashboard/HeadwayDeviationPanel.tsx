@@ -8,7 +8,8 @@ import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover
 import { format } from 'date-fns';
 import { Calendar } from '@/components/ui/calendar';
 import { cn } from '@/lib/utils';
-import { Button } from '@/components/ui/button'; // Added this import
+import { Button } from '@/components/ui/button';
+import OpenLayersMap from '@/components/OpenLayersMap'; // Import the new map component
 
 const HeadwayDeviationPanel = () => {
   const [date, setDate] = useState<Date | undefined>(new Date("2025-06-23T00:00:00"));
@@ -16,14 +17,23 @@ const HeadwayDeviationPanel = () => {
   const [timeOfDay, setTimeOfDay] = useState('day');
   const [grc, setGrc] = useState('all');
 
+  // Mock data for points on the map (Singapore coordinates)
+  const singaporePoints = [
+    { id: 'p1', lon: 103.851959, lat: 1.290270, color: 'red' }, // Marina Bay Sands area
+    { id: 'p2', lon: 103.819836, lat: 1.352083, color: 'green' }, // Orchard Road area
+    { id: 'p3', lon: 103.8638, lat: 1.3096, color: 'blue' }, // Bugis area
+    { id: 'p4', lon: 103.7764, lat: 1.3059, color: 'orange' }, // Jurong East area
+    { id: 'p5', lon: 103.9894, lat: 1.3678, color: 'purple' }, // Changi Airport area
+  ];
+
   return (
-    <div className="glass-card p-4 h-full flex flex-col"> {/* Reduced p-6 to p-4 */}
-      <h2 className="text-xl font-semibold text-ginny-orange mb-3 flex items-center"> {/* Reduced mb-4 to mb-3 */}
+    <div className="glass-card p-4 h-full flex flex-col">
+      <h2 className="text-xl font-semibold text-ginny-orange mb-3 flex items-center">
         <span className="w-3 h-3 bg-ginny-orange rounded-full mr-2"></span>
         HEADWAY DEVIATION
       </h2>
 
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-3 mb-4"> {/* Reduced gap-4 to gap-3, mb-6 to mb-4 */}
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-3 mb-4">
         <div>
           <label className="block text-gray-400 text-sm mb-2">Week Start from:</label>
           <Popover>
@@ -52,7 +62,7 @@ const HeadwayDeviationPanel = () => {
 
         <div>
           <label className="block text-gray-400 text-sm mb-2">Day Type</label>
-          <div className="flex flex-col space-y-1"> {/* Reduced space-y-2 to space-y-1 */}
+          <div className="flex flex-col space-y-1">
             <label className="flex items-center text-white">
               <input
                 type="radio"
@@ -80,7 +90,7 @@ const HeadwayDeviationPanel = () => {
 
         <div>
           <label className="block text-gray-400 text-sm mb-2">Time of Day</label>
-          <div className="flex flex-col space-y-1"> {/* Reduced space-y-2 to space-y-1 */}
+          <div className="flex flex-col space-y-1">
             <label className="flex items-center text-white">
               <input
                 type="radio"
@@ -123,11 +133,12 @@ const HeadwayDeviationPanel = () => {
         </div>
       </div>
 
-      <div className="flex-1 relative min-h-[300px] lg:min-h-[380px]"> {/* Reduced lg:min-h from 450px to 380px */}
-        <img
-          src="/lovable-uploads/singapore-map.png"
-          alt="Headway Deviation Map"
-          className="absolute inset-0 w-full h-full object-contain"
+      <div className="flex-1 relative min-h-[300px] lg:min-h-[380px]">
+        <OpenLayersMap
+          center={[103.8198, 1.3521]} // Center of Singapore
+          zoom={11}
+          points={singaporePoints}
+          className="rounded-md overflow-hidden" // Apply styling to the map container
         />
       </div>
       <div className="text-right text-gray-400 text-xs mt-4">
