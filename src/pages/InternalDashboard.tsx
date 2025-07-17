@@ -42,12 +42,12 @@ const InternalDashboard = () => {
       <DashboardSidebar />
       <div className="flex-1 flex flex-col overflow-hidden">
         <DashboardHeader />
-        <main className="flex-1 p-6 overflow-auto">
-          <div className="grid grid-cols-12 gap-6">
+        <main className="flex-1 p-4 overflow-auto"> {/* Reduced padding from p-6 to p-4 */}
+          <div className="grid grid-cols-12 gap-4"> {/* Reduced gap from gap-6 to gap-4 */}
             {/* Left Column */}
-            <div className="col-span-12 lg:col-span-3 space-y-6">
+            <div className="col-span-12 lg:col-span-3 space-y-4"> {/* Reduced space-y from space-y-6 to space-y-4 */}
               {/* E-BUS 1 */}
-              <div className="glass-card p-4">
+              <div className="glass-card p-3"> {/* Reduced padding from p-4 to p-3 */}
                 <h2 className="text-lg font-semibold text-ginny-teal mb-4 flex items-center">
                   <span className="w-3 h-3 bg-ginny-teal rounded-full mr-2"></span>
                   E-BUS
@@ -69,7 +69,7 @@ const InternalDashboard = () => {
               </div>
 
               {/* CJB HEALTH 1 */}
-              <div className="glass-card p-4">
+              <div className="glass-card p-3"> {/* Reduced padding from p-4 to p-3 */}
                 <h2 className="text-lg font-semibold text-ginny-teal mb-4 flex items-center">
                   <span className="w-3 h-3 bg-ginny-teal rounded-full mr-2"></span>
                   CJB HEALTH
@@ -97,7 +97,7 @@ const InternalDashboard = () => {
               </div>
 
               {/* E-BUS 2 */}
-              <div className="glass-card p-4">
+              <div className="glass-card p-3"> {/* Reduced padding from p-4 to p-3 */}
                 <h2 className="text-lg font-semibold text-ginny-purple mb-4 flex items-center">
                   <span className="w-3 h-3 bg-ginny-purple rounded-full mr-2"></span>
                   E-BUS
@@ -119,7 +119,7 @@ const InternalDashboard = () => {
               </div>
 
               {/* CJB HEALTH 2 */}
-              <div className="glass-card p-4">
+              <div className="glass-card p-3"> {/* Reduced padding from p-4 to p-3 */}
                 <h2 className="text-lg font-semibold text-ginny-purple mb-4 flex items-center">
                   <span className="w-3 h-3 bg-ginny-purple rounded-full mr-2"></span>
                   CJB HEALTH
@@ -153,7 +153,7 @@ const InternalDashboard = () => {
             </div>
 
             {/* Right Column */}
-            <div className="col-span-12 lg:col-span-3 space-y-6">
+            <div className="col-span-12 lg:col-span-3 space-y-4"> {/* Reduced space-y from space-y-6 to space-y-4 */}
               <ETAPanel />
               <SafetyPanel />
             </div>

@@ -17,7 +17,7 @@ const passengerFallData = [
 
 const SafetyPanel = () => {
   return (
-    <div className="glass-card p-4">
+    <div className="glass-card p-3"> {/* Reduced padding from p-4 to p-3 */}
       <div className="flex justify-between items-center mb-4">
         <h2 className="text-lg font-semibold text-ginny-orange flex items-center">
           <span className="w-3 h-3 bg-ginny-orange rounded-full mr-2"></span>

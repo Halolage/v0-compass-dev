@@ -17,7 +17,7 @@ const HeadwayDeviationPanel = () => {
   const [grc, setGrc] = useState('all');
 
   return (
-    <div className="glass-card p-6 h-full flex flex-col">
+    <div className="glass-card p-4 h-full flex flex-col"> {/* Reduced padding from p-6 to p-4 */}
       <h2 className="text-xl font-semibold text-ginny-orange mb-4 flex items-center">
         <span className="w-3 h-3 bg-ginny-orange rounded-full mr-2"></span>
         HEADWAY DEVIATION
@@ -123,7 +123,7 @@ const HeadwayDeviationPanel = () => {
         </div>
       </div>
 
-      <div className="flex-1 relative min-h-[400px] lg:min-h-[600px]">
+      <div className="flex-1 relative min-h-[300px] lg:min-h-[450px]"> {/* Reduced min-heights */}
         <img
           src="/lovable-uploads/singapore-map.png"
           alt="Headway Deviation Map"
