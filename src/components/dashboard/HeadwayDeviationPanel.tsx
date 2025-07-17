@@ -8,7 +8,7 @@ import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover
 import { format } from 'date-fns';
 import { Calendar } from '@/components/ui/calendar';
 import { cn } from '@/lib/utils';
-import { Button } from '@/components/ui/button'; // Added this import
+import { Button } from '@/components/ui/button';
 
 const HeadwayDeviationPanel = () => {
   const [date, setDate] = useState<Date | undefined>(new Date("2025-06-23T00:00:00"));
@@ -70,7 +70,7 @@ const HeadwayDeviationPanel = () => {
                 name="dayType"
                 value="weekend"
                 checked={dayType === 'weekend'}
-                onChange={(e) => setDayType(e.target.value)}
+                onChange={(e) => setTimeOfDay(e.target.value)}
                 className="mr-2 accent-ginny-teal"
               />
               Weekend
@@ -123,7 +123,7 @@ const HeadwayDeviationPanel = () => {
         </div>
       </div>
 
-      <div className="flex-1 relative min-h-[400px] lg:min-h-[600px]">
+      <div className="flex-1 relative">
         <img
           src="/lovable-uploads/singapore-map.png"
           alt="Headway Deviation Map"
