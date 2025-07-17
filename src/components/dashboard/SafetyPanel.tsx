@@ -17,8 +17,8 @@ const passengerFallData = [
 
 const SafetyPanel = () => {
   return (
-    <div className="glass-card p-3"> {/* Reduced p-4 to p-3 */}
-      <div className="flex justify-between items-center mb-3"> {/* Reduced mb-4 to mb-3 */}
+    <div className="glass-card p-3"> {/* Kept p-3 */}
+      <div className="flex justify-between items-center mb-2"> {/* Reduced mb-3 to mb-2 */}
         <h2 className="text-lg font-semibold text-ginny-orange flex items-center">
           <span className="w-3 h-3 bg-ginny-orange rounded-full mr-2"></span>
           SAFETY
@@ -26,8 +26,8 @@ const SafetyPanel = () => {
         <span className="text-gray-400 text-xs">Last Update: 1 June 2025, 10:23AM</span>
       </div>
 
-      <h3 className="text-white text-sm mb-2">Bus Accidents by Operators</h3> {/* Reduced mb-3 to mb-2 */}
-      <div className="overflow-x-auto mb-4"> {/* Reduced mb-6 to mb-4 */}
+      <h3 className="text-white text-sm mb-1">Bus Accidents by Operators</h3> {/* Reduced mb-2 to mb-1 */}
+      <div className="overflow-x-auto mb-2"> {/* Reduced mb-4 to mb-2 */}
         <table className="w-full text-left text-sm">
           <thead>
             <tr className="border-b border-ginny-teal/30">
@@ -48,7 +48,7 @@ const SafetyPanel = () => {
         </table>
       </div>
 
-      <h3 className="text-white text-sm mb-2">Passenger Fall Analysis</h3> {/* Reduced mb-3 to mb-2 */}
+      <h3 className="text-white text-sm mb-1">Passenger Fall Analysis</h3> {/* Reduced mb-2 to mb-1 */}
       <div className="overflow-x-auto">
         <table className="w-full text-left text-sm">
           <thead>
