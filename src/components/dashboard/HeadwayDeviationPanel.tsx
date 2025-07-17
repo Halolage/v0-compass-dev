@@ -123,7 +123,7 @@ const HeadwayDeviationPanel = () => {
         </div>
       </div>
 
-      <div className="flex-1 relative min-h-[400px] lg:min-h-[600px]">
+      <div className="flex-1 relative min-h-[300px] lg:min-h-[450px]"> {/* Reduced min-height */}
         <img
           src="/lovable-uploads/singapore-map.png"
           alt="Headway Deviation Map"
