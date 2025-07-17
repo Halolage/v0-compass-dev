@@ -88,7 +88,7 @@ const Analytics = () => {
         [0.5, 'rgba(0, 120, 190, 0.8)'],
         [0.75, 'rgba(0, 160, 230, 0.8)'],
         [1, 'rgba(0, 200, 255, 0.8)']
-      ]
+      ] as [number, string][] // Explicitly cast to the correct tuple type
     }
   ];
 

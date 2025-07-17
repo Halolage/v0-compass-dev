@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Plot from 'react-plotly.js';
-import type { Layout, Config, Data, PlotData } from 'plotly.js'; // Added PlotData
+import type { Layout, Config, Data, PlotData } from 'plotly.js';
 
 interface PlotlyChartProps {
   type: 'line' | 'bar' | 'scatter' | 'pie' | 'heatmap';
@@ -55,18 +55,18 @@ const PlotlyChart: React.FC<PlotlyChartProps> = ({
     const colors = ['#00c6ff', '#00ff7f', '#ff9d5c', '#7e69AB', '#ff4040'];
     const defaultColor = colors[index % colors.length];
 
-    // Cast to PlotData to access common properties like line and marker
-    const plotTrace = trace as Partial<PlotData>;
+    // Cast to any to allow flexible access to line and marker properties
+    const anyTrace = trace as any;
 
     return {
       ...trace,
       line: {
-        ...plotTrace.line,
-        color: plotTrace.line?.color || defaultColor
+        ...anyTrace.line,
+        color: anyTrace.line?.color || defaultColor
       },
       marker: {
-        ...plotTrace.marker,
-        color: plotTrace.marker?.color || defaultColor
+        ...anyTrace.marker,
+        color: anyTrace.marker?.color || defaultColor
       }
     };
   });
