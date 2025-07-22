@@ -33,7 +33,7 @@ const DashboardHeader = () => {
           </Link>
         </Button>
         <div className="flex items-center ml-4">
-          <img src="/lovable-uploads/Picture1.png" alt="Ask Me" className="h-12 w-auto" />
+          <img src="/Images/askcompass.png"  alt="Ask Me" className="h-12 w-auto" />
         </div>
       </div>
     </header>
