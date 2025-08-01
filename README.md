@@ -1,73 +1,29 @@
-# Welcome to your Lovable project
+# AI Development Rules for COMPASS Application
 
-## Project info
+This document outlines the core technologies and best practices for developing the COMPASS application.
 
-**URL**: https://lovable.dev/projects/cc884f5a-13d9-4694-8aac-253c64f2f58e
+## Tech Stack Overview
 
-## How can I edit this code?
+*   **Frontend Framework:** React
+*   **Language:** TypeScript
+*   **Build Tool:** Vite
+*   **Styling:** Tailwind CSS
+*   **UI Component Library:** shadcn/ui (built on Radix UI)
+*   **Routing:** React Router
+*   **Icons:** Lucide React
+*   **Charting Libraries:** Plotly.js and Recharts
+*   **Animation Library:** Framer Motion
 
-There are several ways of editing your application.
+## Library Usage Guidelines
 
-**Use Lovable**
+To maintain consistency and efficiency, please adhere to the following guidelines when using libraries:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/cc884f5a-13d9-4694-8aac-253c64f2f58e) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/cc884f5a-13d9-4694-8aac-253c64f2f58e) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+*   **React & TypeScript:** Use React for building UI components and TypeScript for all application logic to ensure type safety and better maintainability.
+*   **React Router:** All client-side routing should be managed using React Router. Keep the main route definitions within `src/App.tsx`.
+*   **Tailwind CSS:** All styling should be implemented using Tailwind CSS utility classes. Prioritize responsive design.
+*   **shadcn/ui:** Utilize components from `shadcn/ui` for common UI elements. **Do not modify the files within `src/components/ui/`**. If a component needs customization beyond its props, create a new component that wraps or extends the `shadcn/ui` component.
+*   **Lucide React:** Use `lucide-react` for all icons throughout the application.
+*   **Plotly.js:** This library is preferred for complex, interactive, and highly customizable charts, especially for time-series data, heatmaps, and stacked bar charts, as seen in the Analytics and CJB Monitoring pages.
+*   **Recharts:** This library is suitable for simpler, responsive charts like basic line charts and bar charts, particularly when quick integration and a clean aesthetic are desired, as demonstrated in the Condition Monitoring page.
+*   **Framer Motion:** Use Framer Motion for declarative and smooth animations.
+*   **File Structure:** New components should always be created in their own dedicated files within `src/components/`. Pages should reside in `src/pages/`.

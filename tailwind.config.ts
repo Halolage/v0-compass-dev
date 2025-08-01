@@ -129,7 +129,7 @@ export default {
 			backgroundImage: {
 				'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
 				'data-pattern': 'linear-gradient(to right, rgba(0,198,255,0) 0, rgba(0,198,255,0.3) 20%, rgba(0,198,255,0) 40%)',
-				'mesh-pattern': 'url("/lovable-uploads/de86c854-3f6e-49f9-aa80-cfa82e1148f4.png")'
+				'mesh-pattern': 'linear-gradient(45deg, rgba(0,198,255,0.1) 25%, transparent 25%), linear-gradient(-45deg, rgba(0,198,255,0.1) 25%, transparent 25%), linear-gradient(45deg, transparent 75%, rgba(0,198,255,0.1) 75%), linear-gradient(-45deg, transparent 75%, rgba(0,198,255,0.1) 75%)'
 			}
 		}
 	},
